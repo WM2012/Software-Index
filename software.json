@@ -1,0 +1,17 @@
+{
+  "featured": ["your-repo-name"],
+  "apps": {
+    "your-repo-name": {
+      "name": "My Cool App",
+      "icon": "🌲",
+      "category": "Utilities",
+      "description": "A short, friendly description that replaces the GitHub repo description.",
+      "screenshot": "screenshots/my-cool-app.png"
+    },
+    "another-repo-name": {
+      "name": "Another App",
+      "icon": "🍃",
+      "category": "Games"
+    }
+  }
+}
